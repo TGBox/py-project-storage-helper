@@ -5,7 +5,10 @@ a = Analysis(
     ['main.py'],
     pathex=[],
     binaries=[],
-    datas=[('py_project_storage_helper/gui', 'py_project_storage_helper/gui')],
+    datas=[
+        ('py_project_storage_helper/gui', 'py_project_storage_helper/gui'),
+        ('assets/project-storage-helper.ico', 'assets')
+    ],
     hiddenimports=['py_project_storage_helper'],
     hookspath=[],
     hooksconfig={},
