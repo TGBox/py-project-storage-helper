@@ -1,6 +1,6 @@
 [project]
 name = "py-project-storage-helper"
-version = "2.3.3"
+version = "2.3.4"
 description = "A python app to manage your code project folders and safe valuable disk space."
 readme = "README.md"
 requires-python = ">=3.14"
@@ -17,4 +17,3 @@ main = "main:main"
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
-
